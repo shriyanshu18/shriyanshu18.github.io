@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head>
+  <head>     <!-- Google tag (gtag.js) -->     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18659600496"></script>     <script>       window.dataLayer = window.dataLayer || [];       function gtag(){dataLayer.push(arguments);}       gtag('js', new Date());       gtag('config', 'AW-18659600496');     </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
@@ -849,7 +849,7 @@
         buttons.forEach(function (btn) {
           btn.addEventListener("click", function () {
             window.dataLayer = window.dataLayer || [];
-            window.dataLayer.push({ event: "play_click" });
+            window.dataLayer.push({ event: "play_click" }); if (typeof gtag === "function") { gtag("event", "conversion", { send_to: "AW-18659600496/H52hCP__8dUdEPDQy8FF", value: 1.0, currency: "INR" }); }
           });
         });
       })();
